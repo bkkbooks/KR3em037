@@ -1177,6 +1177,7 @@ markers:
   - {type: 'tls:seg-end', offset: 8492, content: '', id: KR3em037_jc_001-d2.p32s62_end, seg_type: comm}
   - {type: 'tls:seg', offset: 8492, content: '', id: KR3em037_jc_001-d2.p32s63}
   - {type: punctuation, offset: 8567, content: (, id: KR3em037_jc_001-bkkpn415}
+  - {type: voice, offset: 8567, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 8569, content: ), id: KR3em037_jc_001-bkkpn416}
   - {type: 'tls:seg-start', offset: 8592, content: '', id: KR3em037_jc_001-d2.p32s64, seg_type: comm, member_ids: [KR3em037_jc_001-d2.p32s64]}
   - {type: 'tls:seg', offset: 8592, content: '', id: KR3em037_jc_001-d2.p32s64}
@@ -3024,4 +3025,4 @@ markers:
   - {type: 'tls:seg-end', offset: 22974, content: '', id: KR3em037_jc_001-d2.p62s2_end, seg_type: comm}
   - {type: xml-element, offset: 22974, content: '', id: KR3em037_jc_001-d2p62_end, name: p, role: close, attrs: {'xml:id': KR3em037_jc_001-d2p62}}
   back: []
-hash: sha256:7920ebc94a28c164b6e4ce5d9774db91c2a40982a7271abc023d76b72d9878c7
+hash: sha256:cb15a5191037144ea7bc063503c06b983b825397e11af36d9049e56c83c12093

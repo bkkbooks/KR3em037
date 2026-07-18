@@ -273,14 +273,18 @@ markers:
   - {type: 'tls:seg-end', offset: 1210, content: '', id: KR3em037_jc_002-d3.p22s2_end, seg_type: comm}
   - {type: 'tls:seg', offset: 1210, content: '', id: KR3em037_jc_002-d3.p22s3}
   - {type: punctuation, offset: 1271, content: (, id: KR3em037_jc_002-bkkpn83}
+  - {type: voice, offset: 1271, length: 2, name: note, id: n1}
   - {type: punctuation, offset: 1273, content: ), id: KR3em037_jc_002-bkkpn84}
   - {type: substitution, offset: 1273, original: 洒, replacement: 灑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17012}}
   - {type: substitution, offset: 1274, original: 洒, replacement: 灑, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-17012}}
   - {type: punctuation, offset: 1281, content: (, id: KR3em037_jc_002-bkkpn85}
+  - {type: voice, offset: 1281, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 1283, content: ), id: KR3em037_jc_002-bkkpn86}
   - {type: punctuation, offset: 1287, content: (, id: KR3em037_jc_002-bkkpn87}
+  - {type: voice, offset: 1287, length: 2, name: note, id: n3}
   - {type: punctuation, offset: 1289, content: ), id: KR3em037_jc_002-bkkpn88}
   - {type: punctuation, offset: 1291, content: (, id: KR3em037_jc_002-bkkpn89}
+  - {type: voice, offset: 1291, length: 2, name: note, id: n4}
   - {type: punctuation, offset: 1293, content: ), id: KR3em037_jc_002-bkkpn90}
   - {type: 'tls:seg-start', offset: 1293, content: '', id: KR3em037_jc_002-d3.p22s4, seg_type: comm, member_ids: [KR3em037_jc_002-d3.p22s4]}
   - {type: 'tls:seg', offset: 1293, content: '', id: KR3em037_jc_002-d3.p22s4}
@@ -399,4 +403,4 @@ markers:
   - {type: 'tls:seg', offset: 2436, content: '', id: KR3em037_jc_002-d3.p40s1}
   - {type: xml-element, offset: 2455, content: '', id: KR3em037_jc_002-d3p40_end, name: p, role: close, attrs: {'xml:id': KR3em037_jc_002-d3p40}}
   back: []
-hash: sha256:a9b6e0f04ac12eb051dcba7e699f01e87ce17ff8e3cf6873a79950cd06adc36a
+hash: sha256:21d91ad7f9e78c539b47668ef859c8ea740abe7989c3fb15d0e5132a6d835d3c
